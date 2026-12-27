@@ -6,7 +6,7 @@ Implements the impulsive difference-equation model described in:
 Strebulaev S. (2026) Regional-scale antibiotic rotation and trojan pro-drugs:
 a model of reciprocal protection against resistance evolution.
 
-Author: Sergey Strebulaev
+Author: Sergei A. Strebulaev
 Date: 2026
 License: CC BY 4.0
 """

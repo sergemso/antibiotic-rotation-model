@@ -7,7 +7,7 @@ Covers:
 - Property-based tests for invariants
 - Reference tests reproducing claims from the final manuscript
 
-Author: Sergey Strebulaev
+Author: Sergei A. Strebulaev
 Date: 2026
 License: CC BY 4.0
 """
